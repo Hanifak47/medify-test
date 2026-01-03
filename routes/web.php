@@ -31,3 +31,20 @@ Route::get('/master-items/delete/{id}', [App\Http\Controllers\MasterItemsControl
 
 
 Route::get('/master-items/update-random-data', [App\Http\Controllers\MasterItemsController::class, 'updateRandomData']);
+
+
+Route::post('/master-items/attach', [App\Http\Controllers\MasterItemsController::class, 'attach']);
+
+// categories
+
+Route::get('/categories', [App\Http\Controllers\CategoriesController::class, 'index']);
+Route::get('/categories/search', [App\Http\Controllers\CategoriesController::class, 'search']);
+Route::get('/categories/form/{method}/{id?}', [App\Http\Controllers\CategoriesController::class, 'formView']);
+Route::post('/categories/form/{method}/{id?}', [App\Http\Controllers\CategoriesController::class, 'formSubmit']);
+
+Route::get('/categories/view/{kode}', [App\Http\Controllers\CategoriesController::class, 'singleView']);
+Route::get('/categories/delete/{id}', [App\Http\Controllers\CategoriesController::class, 'delete']);
+
+
+Route::get('/categories/delete/{id}', [App\Http\Controllers\CategoriesController::class, 'delete']);
+
